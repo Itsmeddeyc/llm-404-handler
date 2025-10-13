@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Page not found</title>
+    <style>
+      body { font-family: system-ui, -apple-system, Arial, sans-serif; 
+padding: 2rem; line-height: 1.5; }
+      .box { max-width: 720px; margin: 0 auto; }
+      .hint { color: #555; }
+      ul { padding-left: 1.2rem; }
+      a { text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      code { background: #f5f5f5; padding: 2px 4px; border-radius: 4px; }
+    </style>
+  </head>
+  <body>
+    <div class="box">
+      <h1>We couldn’t find <code>{{ broken_url }}</code></h1>
+      <p class="hint">Here are some pages that might be what you 
+wanted:</p>
+      <div>
+        {{ suggestions_html | safe }}
+      </div>
+      <p class="hint">If none of these help, head back to the <a 
+href="/">homepage</a>.</p>
+    </div>
+  </body>
+</html>
+

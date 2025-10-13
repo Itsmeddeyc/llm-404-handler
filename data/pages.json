@@ -1,0 +1,27 @@
+[
+  {
+    "url": "/",
+    "title": "Homepage",
+    "description": "Start here",
+    "summary": "Main landing page for the site."
+  },
+  {
+    "url": "/products",
+    "title": "All Products",
+    "description": "Browse products",
+    "summary": "Catalogue of all products and categories."
+  },
+  {
+    "url": "/pricing",
+    "title": "Pricing",
+    "description": "Plans & pricing",
+    "summary": "Pricing for standard and enterprise plans."
+  },
+  {
+    "url": "/contact",
+    "title": "Contact Us",
+    "description": "Get in touch",
+    "summary": "Ways to contact sales or support."
+  }
+]
+
